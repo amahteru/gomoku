@@ -1,10 +1,12 @@
 # Gomoku Online (五子棋在线对战)
 
-![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-Realtime-010101?logo=socketdotio&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
-
 一个基于 Node.js 和 Socket.io 实现的实时在线五子棋游戏。支持在线房间对战、AI 模式、禁手规则及断线重连。
 
-## ✨ 核心功能
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-Realtime-010101?logo=socketdotio&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
+
+## 功能
 
 - **实时对战**：基于 Socket.io 的在线房间对战系统。
 - **AI 模式**：集成 Web Worker 运行的 AI 算法，支持单机练习。
@@ -12,14 +14,14 @@
 - **对局功能**：支持悔棋申请、求和、续局（交换先后手）。
 - **弹性连接**：内置 Session 机制，支持 60 秒内断线重连。
 
-## 🛠️ 技术栈
+## 技术
 
-- **后端**: Node.js, Express
-- **实时通信**: Socket.io
-- **前端**: 原生 JavaScript (ES6+), CSS3, HTML5
-- **性能优化**: 开启 Gzip 压缩 (`compression`)，AI 计算运行在 Web Worker。
+- **后端**：Node.js, Express
+- **实时通信**：Socket.io
+- **前端**：原生 JavaScript (ES6+), CSS3, HTML5
+- **性能优化**：开启 Gzip 压缩 (`compression`)，AI 计算运行在 Web Worker。
 
-## 📂 项目结构
+## 结构
 
 ```text
 ├── package-lock.json   # 依赖锁定文件
@@ -44,6 +46,6 @@
         └── ui.js       # UI 交互控制
 ```
 
-## 📄 许可证 (License)
+## 协议
 
-本项目基于 [MIT](LICENSE) 协议开源。
+本项目采用 [MIT 许可证](./LICENSE) 开源。
