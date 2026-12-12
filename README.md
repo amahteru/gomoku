@@ -1,4 +1,4 @@
-# Gomoku Online (五子棋在线对战)
+# Gomoku Online
 
 一个基于 Node.js 和 Socket.io 实现的实时在线五子棋游戏。支持在线房间对战、AI 模式、禁手规则及断线重连。
 
