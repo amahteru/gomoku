@@ -14,6 +14,17 @@
 - **对局功能**：支持悔棋申请、求和、续局（交换先后手）。
 - **弹性连接**：内置 Session 机制，支持 60 秒内断线重连。
 
+## 部署
+
+需要 Node.js。
+
+```bash
+npm install
+npm start
+```
+
+默认监听 3000 端口，可通过环境变量 `PORT` 修改。启动后访问 `http://localhost:3000`。
+
 ## 技术
 
 - **后端**：Node.js, Express
